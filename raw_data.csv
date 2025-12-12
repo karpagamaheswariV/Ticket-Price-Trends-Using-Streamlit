@@ -1,0 +1,101 @@
+title_name,price_usd,status,rating,flight_class,airline,flight_number,departure_city,arrival_city,days_until_departure
+United F511,731.18,Sold Out,4.1,Premium Economy,United,511,1.0,Boston,52
+Southwest F536,4159.05,Sold Out,4.3,First Class,Southwest,536,2.0,Houston,66
+Vistara F709,2918.3,Sold Out,4.0,Business,Vistara,709,3.0,Dallas,73
+Vistara F640,5305.19,Available,4.0,First Class,Vistara,640,4.0,Boston,64
+IndiGo F594,212.1,Limited Seats,4.2,Economy,IndiGo,594,5.0,Atlanta,75
+Spirit F183,6245.34,Limited Seats,4.8,First Class,Spirit,183,6.0,Seattle,22
+Southwest F696,2903.21,Available,4.4,Business,Southwest,696,7.0,Boston,51
+JetBlue F567,551.02,Limited Seats,3.6,Premium Economy,JetBlue,567,8.0,Boston,36
+Vistara F949,1573.83,Limited Seats,4.8,Business,Vistara,949,9.0,Seattle,13
+Southwest F856,2118.66,Available,4.6,Business,Southwest,856,10.0,Seattle,12
+Delta F114,7935.63,Limited Seats,4.7,First Class,Delta,114,11.0,Dallas,63
+American F226,249.25,Limited Seats,3.4,Economy,American,226,12.0,Dallas,34
+United F150,2009.39,Limited Seats,4.5,Business,United,150,13.0,San Francisco,67
+JetBlue F419,706.15,Available,3.8,Premium Economy,JetBlue,419,14.0,Boston,48
+American F324,6500.84,Limited Seats,4.4,First Class,American,324,15.0,Los Angeles,8
+Southwest F743,674.05,Sold Out,3.5,Premium Economy,Southwest,743,16.0,Dallas,46
+United F473,338.85,Available,4.0,Economy,United,473,17.0,San Francisco,76
+Air India F992,4653.07,Sold Out,4.2,First Class,Air India,992,18.0,Atlanta,8
+Qatar Airways F443,4946.83,Available,4.5,First Class,Qatar Airways,443,19.0,New York,72
+United F934,397.25,Sold Out,4.1,Economy,United,934,20.0,Denver,31
+Air India F769,4621.01,Sold Out,4.1,First Class,Air India,769,21.0,New York,36
+Emirates F439,3270.04,Sold Out,4.1,Business,Emirates,439,22.0,Atlanta,88
+Spirit F307,411.87,Sold Out,4.4,Premium Economy,Spirit,307,23.0,Los Angeles,75
+Vistara F163,6250.69,Available,4.3,First Class,Vistara,163,24.0,New York,64
+Spirit F439,536.91,Available,4.0,Premium Economy,Spirit,439,25.0,Dallas,67
+JetBlue F536,372.56,Available,4.5,Economy,JetBlue,536,26.0,Denver,52
+American F401,452.18,Limited Seats,3.6,Premium Economy,American,401,27.0,San Francisco,76
+Delta F169,1716.62,Sold Out,4.9,Business,Delta,169,28.0,Denver,77
+United F524,3183.89,Sold Out,4.9,Business,United,524,29.0,Houston,89
+United F110,6755.86,Sold Out,4.1,First Class,United,110,30.0,Chicago,46
+Air India F703,6440.79,Limited Seats,5.0,First Class,Air India,703,31.0,Seattle,83
+Spirit F369,6649.44,Sold Out,4.0,First Class,Spirit,369,32.0,New York,48
+JetBlue F407,246.91,Sold Out,4.3,Economy,JetBlue,407,33.0,Chicago,42
+United F707,1680.51,Available,4.2,Business,United,707,34.0,Dallas,83
+Spirit F555,399.56,Available,3.2,Economy,Spirit,555,35.0,Chicago,13
+Spirit F821,745.02,Available,3.2,Premium Economy,Spirit,821,36.0,Boston,89
+Delta F832,3409.52,Available,4.3,Business,Delta,832,37.0,Denver,48
+Emirates F778,2130.15,Available,4.3,Business,Emirates,778,38.0,Houston,59
+British Airways F537,234.93,Available,4.4,Economy,British Airways,537,39.0,San Francisco,77
+United F173,4944.05,Available,4.1,First Class,United,173,40.0,San Francisco,55
+Vistara F449,7557.19,Available,4.9,First Class,Vistara,449,41.0,Chicago,4
+Air India F934,6422.83,Limited Seats,4.2,First Class,Air India,934,42.0,New York,1
+Emirates F830,422.77,Limited Seats,4.0,Premium Economy,Emirates,830,43.0,San Francisco,26
+IndiGo F562,794.85,Limited Seats,3.1,Premium Economy,IndiGo,562,44.0,Atlanta,57
+American F368,485.84,Sold Out,3.5,Premium Economy,American,368,45.0,Boston,56
+American F576,2380.69,Limited Seats,4.1,Business,American,576,46.0,Dallas,34
+Delta F732,3040.18,Available,4.5,Business,Delta,732,47.0,Chicago,66
+United F374,3204.72,Limited Seats,4.8,Business,United,374,48.0,San Francisco,39
+Emirates F518,3283.95,Available,5.0,Business,Emirates,518,49.0,Los Angeles,62
+United F359,251.18,Available,4.5,Economy,United,359,50.0,Seattle,10
+Southwest F760,2542.23,Sold Out,4.9,Business,Southwest,760,1.0,Atlanta,62
+JetBlue F639,2393.19,Limited Seats,4.0,Business,JetBlue,639,2.0,New York,17
+American F681,175.33,Available,3.7,Economy,American,681,3.0,Seattle,36
+Emirates F896,404.2,Sold Out,3.9,Premium Economy,Emirates,896,4.0,Houston,50
+IndiGo F960,196.62,Sold Out,3.8,Economy,IndiGo,960,5.0,Chicago,31
+Spirit F360,2540.3,Limited Seats,4.8,Business,Spirit,360,6.0,Atlanta,15
+United F292,5875.21,Sold Out,4.7,First Class,United,292,7.0,Dallas,77
+Air India F189,6832.55,Limited Seats,4.1,First Class,Air India,189,8.0,Miami,5
+JetBlue F201,457.07,Available,4.3,Premium Economy,JetBlue,201,9.0,Boston,1
+United F264,374.5,Available,3.3,Economy,United,264,10.0,New York,28
+Delta F404,223.76,Limited Seats,3.2,Economy,Delta,404,11.0,Houston,89
+Emirates F486,352.5,Limited Seats,4.1,Economy,Emirates,486,12.0,Houston,43
+Southwest F989,552.01,Available,4.2,Premium Economy,Southwest,989,13.0,Chicago,8
+American F575,602.18,Limited Seats,3.0,Premium Economy,American,575,14.0,San Francisco,24
+Qatar Airways F833,7887.06,Sold Out,4.1,First Class,Qatar Airways,833,15.0,Atlanta,30
+IndiGo F656,1392.12,Available,4.7,Business,IndiGo,656,16.0,Boston,45
+JetBlue F597,4078.84,Sold Out,4.2,First Class,JetBlue,597,17.0,Seattle,46
+United F744,1701.39,Sold Out,4.8,Business,United,744,18.0,Denver,56
+American F161,4083.19,Limited Seats,4.4,First Class,American,161,19.0,Houston,63
+American F690,181.51,Limited Seats,4.0,Economy,American,690,20.0,Houston,24
+JetBlue F619,5420.42,Available,4.2,First Class,JetBlue,619,21.0,New York,32
+JetBlue F529,259.0,Limited Seats,4.4,Economy,JetBlue,529,22.0,Boston,54
+British Airways F459,7698.25,Limited Seats,4.7,First Class,British Airways,459,23.0,Denver,50
+United F272,5436.88,Limited Seats,4.1,First Class,United,272,24.0,New York,47
+Southwest F978,5542.14,Limited Seats,4.4,First Class,Southwest,978,25.0,Seattle,90
+IndiGo F855,566.09,Sold Out,3.6,Premium Economy,IndiGo,855,26.0,Seattle,42
+American F351,649.99,Limited Seats,3.3,Premium Economy,American,351,27.0,Atlanta,7
+Qatar Airways F811,245.52,Available,3.0,Economy,Qatar Airways,811,28.0,Seattle,38
+American F367,1520.58,Sold Out,4.3,Business,American,367,29.0,Seattle,4
+JetBlue F106,4986.11,Limited Seats,4.8,First Class,JetBlue,106,30.0,Chicago,87
+Delta F362,175.87,Limited Seats,4.3,Economy,Delta,362,31.0,Atlanta,73
+Qatar Airways F272,7924.14,Limited Seats,4.5,First Class,Qatar Airways,272,32.0,San Francisco,29
+United F620,3469.37,Limited Seats,5.0,Business,United,620,33.0,Seattle,36
+United F191,2863.27,Sold Out,4.7,Business,United,191,34.0,San Francisco,86
+Qatar Airways F500,752.41,Limited Seats,4.4,Premium Economy,Qatar Airways,500,35.0,Boston,9
+JetBlue F357,607.05,Limited Seats,3.3,Premium Economy,JetBlue,357,36.0,Dallas,86
+British Airways F541,294.1,Limited Seats,3.4,Economy,British Airways,541,37.0,San Francisco,43
+IndiGo F960,6297.03,Limited Seats,4.4,First Class,IndiGo,960,38.0,Miami,9
+Southwest F710,304.41,Available,3.5,Economy,Southwest,710,39.0,Dallas,34
+Emirates F761,778.56,Limited Seats,3.1,Premium Economy,Emirates,761,40.0,Boston,2
+Vistara F457,201.32,Available,3.0,Economy,Vistara,457,41.0,Seattle,19
+IndiGo F935,769.05,Limited Seats,3.9,Premium Economy,IndiGo,935,42.0,Boston,60
+JetBlue F462,674.03,Limited Seats,3.1,Premium Economy,JetBlue,462,43.0,New York,49
+Delta F951,730.04,Available,4.0,Premium Economy,Delta,951,44.0,Seattle,4
+JetBlue F685,2220.26,Sold Out,4.0,Business,JetBlue,685,45.0,Chicago,87
+Emirates F795,6421.42,Available,4.3,First Class,Emirates,795,46.0,San Francisco,21
+Emirates F781,1916.62,Limited Seats,4.8,Business,Emirates,781,47.0,New York,8
+Spirit F295,2470.68,Limited Seats,4.6,Business,Spirit,295,48.0,Denver,34
+Southwest F136,1881.29,Sold Out,4.2,Business,Southwest,136,49.0,Houston,74
+JetBlue F415,446.27,Available,3.8,Premium Economy,JetBlue,415,50.0,Chicago,4
